@@ -86,7 +86,7 @@ namespace Todo.API.Controllers
                 if (todo != null)
                 {
                     _mapper.Map<TodoInputModel, TodoItem>(todoInputModel, todo);
-                    await _todoService.Update(todo);
+                    await _todoService.Create(todo);
                     return Ok("Updated Successfully");
                 }
 

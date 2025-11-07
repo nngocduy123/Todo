@@ -31,7 +31,4 @@
     <PackageReference Include="MockQueryable.NSubstitute" Version="7.0.0" />
     <PackageReference Include="MockQueryable.FakeItEasy" Version="7.0.0" />
   </ItemGroup>
-  <ItemGroup>
-    <ProjectReference Include="..\Todo.Common\Todo.Common.csproj" />
-  </ItemGroup>
 </Project>
